@@ -84,7 +84,7 @@ shortBreakOption.addEventListener('click', () => {
 
 longBreakOption.addEventListener('click', () => {
     currentMode = "Long Break";
-    totalSeconds = 0.1 * 60;
+    totalSeconds = 30 * 60;
     updateDisplay();
     dropdownContent.style.display = 'none';
 });
