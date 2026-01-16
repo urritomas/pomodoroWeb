@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pomodoro Timer</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="timer.png" type="image/x-icon">
+</head>
+<body>
+    <h1>Pomodoro Timer </h1>
+    <div id = "timer">
+        <span id="minutes">25</span>:<span id="seconds">00</span>
+    </div>
+    <button id="start">Start</button>
+    <button id="reset">Reset</button>
+    <div class="dropdown">
+        <button id="dropdownBtn">Change Timer</button>
+        <div id="dropdownContent"class="dropdown-content">
+            <a href="#" id="pomodoroOption">Pomodoro (25 min)</a>
+            <a href="#" id="shortBreakOption">Short Break (5 min)</a>
+            <a href="#" id="longBreakOption">Long Break (30 min)</a>
+
+        </div>
+    </div>
+    
+    
+    
+    <script defer src="function.js"></script>
+</body>
+</html>

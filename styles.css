@@ -1,0 +1,173 @@
+body {
+    font-family: 'Arial Black', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    background: 
+        repeating-linear-gradient(0deg, #1e90ff 0px, #1e90ff 32px, #87ceeb 32px, #87ceeb 64px);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+h1 {
+    font-size: 3rem;
+    color: #ff0000;
+    text-shadow: 
+        4px 0px 0px #ffff00,
+        -4px 0px 0px #ffff00,
+        0px 4px 0px #000;
+    letter-spacing: 6px;
+    margin: 2rem 0;
+    image-rendering: pixelated;
+}
+
+header, footer {
+    background-color: #228b22;
+    color: white;
+    padding: 1rem;
+    border: 8px solid #000;
+}
+
+main {
+    padding: 2rem;
+}
+
+#output {
+    margin-top: 1rem;
+    font-weight: bold;
+    color: #fff;
+}
+
+/* Mario-style timer display */
+#timer {
+    font-size: 5rem;
+    font-weight: bold;
+    margin-bottom: 2rem;
+    letter-spacing: 12px;
+    color: #ffff00;
+    background: repeating-linear-gradient(
+        90deg,
+        #ff0000 0px, #ff0000 20px,
+        #fff 20px, #fff 24px
+    );
+    padding: 2rem 3rem;
+    display: inline-block;
+    border: 16px solid;
+    border-color: #8b0000 #000 #000 #8b0000;
+    box-shadow: 
+        inset 4px 4px 0px rgba(255, 255, 255, 0.3),
+        inset -4px -4px 0px rgba(0, 0, 0, 0.5),
+        16px 16px 0px rgba(0, 0, 0, 0.7);
+    text-shadow: 
+        2px 2px 0px #000,
+        4px 4px 0px #8b0000;
+    image-rendering: pixelated;
+}
+
+button {
+    padding: 1.2rem 2.4rem;
+    margin: 0.8rem;
+    font-size: 1.2rem;
+    cursor: pointer;
+    font-weight: bold;
+    letter-spacing: 3px;
+    background: linear-gradient(180deg, #ff6b35 0%, #e55100 50%, #cc4400 100%);
+    color: #fff;
+    border: 8px solid;
+    border-color: #ffaa66 #662200 #330000 #ffaa66;
+    box-shadow: 
+        inset 3px 3px 0px rgba(255, 200, 100, 0.4),
+        inset -3px -3px 0px rgba(0, 0, 0, 0.4),
+        10px 10px 0px rgba(0, 0, 0, 0.6);
+    image-rendering: pixelated;
+    transition: transform 0.05s;
+}
+
+button:hover {
+    transform: translate(-3px, -3px);
+    box-shadow: 
+        inset 3px 3px 0px rgba(255, 200, 100, 0.4),
+        inset -3px -3px 0px rgba(0, 0, 0, 0.4),
+        13px 13px 0px rgba(0, 0, 0, 0.6);
+}
+
+button:active {
+    transform: translate(3px, 3px);
+    box-shadow: 
+        inset 3px 3px 0px rgba(255, 200, 100, 0.4),
+        inset -3px -3px 0px rgba(0, 0, 0, 0.4),
+        4px 4px 0px rgba(0, 0, 0, 0.6);
+}
+
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+#dropdownBtn {
+    padding: 1.2rem 2.4rem;
+    font-size: 1.2rem;
+    cursor: pointer;
+    font-weight: bold;
+    letter-spacing: 3px;
+    background: linear-gradient(180deg, #ff6b35 0%, #e55100 50%, #cc4400 100%);
+    color: #fff;
+    border: 8px solid;
+    border-color: #ffaa66 #662200 #330000 #ffaa66;
+    box-shadow: 
+        inset 3px 3px 0px rgba(255, 200, 100, 0.4),
+        inset -3px -3px 0px rgba(0, 0, 0, 0.4),
+        10px 10px 0px rgba(0, 0, 0, 0.6);
+    image-rendering: pixelated;
+}
+
+#dropdownBtn:hover {
+    transform: translate(-3px, -3px);
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background: repeating-linear-gradient(
+        90deg,
+        #228b22 0px, #228b22 16px,
+        #32cd32 16px, #32cd32 32px
+    );
+    border: 12px solid;
+    border-color: #ffff00 #000 #000 #ffff00;
+    min-width: 220px;
+    box-shadow: 
+        inset 3px 3px 0px rgba(255, 255, 255, 0.2),
+        inset -3px -3px 0px rgba(0, 0, 0, 0.5),
+        10px 10px 0px rgba(0, 0, 0, 0.7);
+    z-index: 1;
+    top: 120%;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.dropdown-content a {
+    display: block;
+    padding: 1rem 1.5rem;
+    text-decoration: none;
+    color: #fff;
+    font-weight: bold;
+    letter-spacing: 2px;
+    border-bottom: 4px solid #000;
+    transition: all 0.05s;
+    background: linear-gradient(180deg, #228b22 0%, #1a6b1a 100%);
+    text-shadow: 2px 2px 0px #000;
+}
+
+.dropdown-content a:last-child {
+    border-bottom: none;
+}
+
+.dropdown-content a:hover {
+    background: linear-gradient(180deg, #32cd32 0%, #228b22 100%);
+    color: #ffff00;
+    text-shadow: 2px 2px 0px #000;
+}
